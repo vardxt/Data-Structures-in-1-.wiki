@@ -12,3 +12,6 @@ Types of DS
 
 # 2.Recursion 
 - Recursive call and base method 
+
+# 3.Algorithm Run time Analysis 
+-Car dealer says - The milage of cars varies on 
